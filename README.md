@@ -14,6 +14,6 @@ _Advent Calendar_
    Encontraréis los archivos en varios de los idiomas más comunes.
 ----------------------------------------------------------------------------------------------
 # DEUTSCH:
-# _Adventskalender_
-  # Ein Adventskalender, der am 1. Dezember beginnt und bis zum 24. Dezember, Heiligabend, dauert.  
-  # Die Dateien sind in mehreren der gängigsten Sprachen verfügbar.
+# _Adventskalender_ 
+   Ein Adventskalender, der am 1. Dezember beginnt und bis zum 24. Dezember, Heiligabend, dauert. 
+   Die Dateien sind in mehreren der gängigsten Sprachen verfügbar.
